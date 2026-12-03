@@ -16,7 +16,7 @@
 ---
 
 ## Ссылка на Git-репозиторий
-
+https://github.com/agafonovasofa631-collab/wed-4.git
 
 ## Цель работы
 Освоить создание и настройку связей между моделями Django (ForeignKey, ManyToManyField, OneToOneField), изучить параметры связей (on_delete, related_name, null, blank, default), научиться применять миграции при добавлении связей к существующим моделям, а также настраивать отображение связанных данных в административной панели Django.
